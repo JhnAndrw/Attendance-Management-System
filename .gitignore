@@ -1,0 +1,18 @@
+# Private email credentials
+/config/email_config.php
+
+# Environment and secret files
+.env
+.env.*
+
+# Backup folders and files
+/Attendance_Backup/
+*.bak
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+# Original database export containing private records
+/record.sql
