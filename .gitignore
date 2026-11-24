@@ -1,4 +1,5 @@
 # Private email credentials
+/config/db.php
 /config/email_config.php
 
 # Environment and secret files
